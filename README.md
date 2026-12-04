@@ -1,4 +1,4 @@
-﻿# AIU-WORLD
+# AIU-WORLD
 
 Campus portal for **Albukhary International University (AIU)** — Next.js 16, React 19, Tailwind CSS 4, Supabase.
 
@@ -28,10 +28,12 @@ Campus portal for **Albukhary International University (AIU)** — Next.js 16, R
 - `npm run lint` — ESLint
 
 ## Structure
-```nsrc/app/          pages (home, countries, events, sports, admin)
+```
+src/app/          pages (home, countries, events, sports, admin)
 src/components/   Navbar, Hero, Stats, Countries, Events, Sports, Footer
 src/lib/          supabase.ts
 public/           logos, campus images
-```n
+```
+
 ## License
-Private — © Albukhary International University.
+© Albukhary International University. All rights reserved.
