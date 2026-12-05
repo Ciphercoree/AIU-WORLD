@@ -4,10 +4,10 @@ Campus portal for **Albukhary International University (AIU)** — Next.js 16, R
 
 ## Features
 - Home — hero, stats, highlights
-- Countries — international student breakdown
+- Countries — international student breakdown, loaded from Supabase, with search
 - Events — campus events listing
 - Sports — sports programs
-- Admin — Supabase-backed dashboard
+- Admin — dashboard layout (sample data for now)
 
 ## Tech Stack
 - Next.js 16 (App Router)
@@ -36,4 +36,6 @@ public/           logos, campus images
 ```
 
 ## License
-© Albukhary International University. All rights reserved.
+© 2026 Musa Abdulkodir Olayiwola ([Ciphercore](https://github.com/Ciphercoree)). All rights reserved.
+
+This is an independent student project. It is not affiliated with or endorsed by Albukhary International University. The university's name, logos and images belong to the university.
